@@ -18,7 +18,6 @@ koleksi generik dan komparator, penanganan eksepsi kustom, pola **DAO (Data Acce
 dan **Strategy Pattern**, pemrosesan latar belakang (*multithreading*), 
 hingga pengujian unit menggunakan **JUnit**.
 
----
 
 ## 2. Fitur
 * **Manajemen Inventaris Perlengkapan (CRUD & Pencarian):** Tambah, ubah, hapus, dan pencarian data perlengkapan camping 
@@ -44,7 +43,6 @@ serta pemuatan data antarmuka Swing yang aman dihentikan tanpa membekukan tampil
 (`AlatTidakSiapSewaException`, `PeriodeSewaTidakValidException`, `StokSewaKurangException`, `InputCampingTidakValidException`, 
 dan `KesalahanPenyimpananException`) dengan pesan kesalahan yang mudah dipahami pengguna.
 
----
 
 ## 3. Cara Menjalankan
 
@@ -83,22 +81,22 @@ Untuk menjalankannya di Apache NetBeans, klik kanan pada proyek SIPACAMP lalu pi
 ## 4. Struktur Paket
 SIPACAMP-2505181012/
 ├── src/
-│   ├── aturan/          # Interface AturanDendaCamping dan implementasi Strategy Pattern denda
-│   ├── aturanurut/      # Comparator UrutHargaLaluStok untuk pengurutan koleksi perlengkapan
-│   ├── basisdata/       # Singleton KoneksiSipacamp, interface PerlengkapanDAO, dan PerlengkapanDAOMySQL
-│   ├── berkas/          # Pengelolaan penyimpanan berkas biner dan ekspor laporan CSV/teks
-│   ├── eksepsi/         # Kelas-kelas custom exception untuk validasi domain dan penyimpanan
-│   ├── entity/          # Kelas domain: AlatCamping (abstract), Tenda, PeralatanMasak,
-│   │                    # TerperiksaBerkala (interface), InfoKelayakan, KelolaAlat, Pelanggan,
-│   │                    # Petugas, PoskoCamping, Persewaan, dan DetailPersewaan
-│   ├── gui/             # Antarmuka Swing & MVC: JendelaUtama, DialogPerlengkapan,
-│   │                    # KontrolPerlengkapan, dan ModelTabelPerlengkapan
-│   ├── layanan/         # InventarisCamping, PemantauPersewaan (thread), dan ValidatorPerlengkapan
-│   ├── paket/           # Kelas generic PaketCamping<T extends AlatCamping>
+│   ├── aturan/         # Interface AturanDendaCamping dan implementasi Strategy Pattern denda
+│   ├── aturanurut/     # Comparator UrutHargaLaluStok untuk pengurutan koleksi perlengkapan
+│   ├── basisdata/      # Singleton KoneksiSipacamp, interface PerlengkapanDAO, dan PerlengkapanDAOMySQL
+│   ├── berkas/         # Pengelolaan penyimpanan berkas biner dan ekspor laporan CSV/teks
+│   ├── eksepsi/        # Kelas-kelas custom exception untuk validasi domain dan penyimpanan
+│   ├── entity/         # Kelas domain: AlatCamping (abstract), Tenda, PeralatanMasak,
+│   │                   # TerperiksaBerkala (interface), InfoKelayakan, KelolaAlat,
+│   │                   # Pelanggan, Petugas, PoskoCamping, Persewaan, dan DetailPersewaan
+│   ├── gui/            # Antarmuka Swing & MVC: JendelaUtama, DialogPerlengkapan,
+│   │                   # KontrolPerlengkapan, dan ModelTabelPerlengkapan
+│   ├── layanan/        # InventarisCamping, PemantauPersewaan (thread), dan ValidatorPerlengkapan
+│   ├── paket/          # Kelas generic PaketCamping
 │   ├── AplikasiSIPACAMP.java
 │   └── Main.java
-├── test/                # Pengujian unit JUnit (TendaDanPersewaanTest, KontrolPerlengkapanTest)
-├── lib/                 # Pustaka eksternal (MySQL Connector/J, JUnit)
+├── test/               # Pengujian unit JUnit (TendaDanPersewaanTest, KontrolPerlengkapanTest)
+├── lib/                # Pustaka eksternal (MySQL Connector/J, JUnit)
 ├── arsip_perlengkapan_sipacamp.dat
 ├── build.xml
 ├── ClassDiagramAkhirSipacamp.png
