@@ -99,7 +99,7 @@ SIPACAMP-2505181012/
 - `build.xml` & `manifest.mf` — Konfigurasi build Apache Ant/NetBeans
 - `README.md` — Dokumentasi utama repositori
 
-5. Atribusi AI
+## 5. Atribusi AI
 Sesuai ketentuan integritas akademik mata kuliah Pemrograman Berorientasi Objek II, 
 penggunaan AI generatif (Google Gemini) dalam proyek ini dibatasi sebagai alat bantu diskusi konsep, 
 peninjauan pesan kesalahan, penyusunan kerangka pengujian, dan perapian dokumentasi, dengan rincian sebagai berikut:
