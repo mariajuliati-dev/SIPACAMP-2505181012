@@ -80,8 +80,6 @@ Untuk menjalankannya di Apache NetBeans, klik kanan pada proyek SIPACAMP lalu pi
 
 ## 4. Struktur Paket
 SIPACAMP-2505181012/
-## 4. Struktur Paket
-
 - `src/` — Kode sumber utama aplikasi
   - `aturan/` — Interface `AturanDendaCamping` dan implementasi Strategy Pattern denda
   - `aturanurut/` — Comparator `UrutHargaLaluStok` untuk pengurutan koleksi perlengkapan
