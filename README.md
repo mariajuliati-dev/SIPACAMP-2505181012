@@ -80,24 +80,26 @@ Untuk menjalankannya di Apache NetBeans, klik kanan pada proyek SIPACAMP lalu pi
 
 ## 4. Struktur Paket
 SIPACAMP-2505181012/
-src/ — Kode sumber utama aplikasi
-aturan/: Interface AturanDendaCamping dan implementasi Strategy Pattern perhitungan denda.
-aturanurut/: Comparator UrutHargaLaluStok untuk pengurutan koleksi perlengkapan.
-basisdata/: Singleton KoneksiSipacamp, interface PerlengkapanDAO, dan PerlengkapanDAOMySQL.
-berkas/: Pengelolaan penyimpanan berkas biner dan ekspor laporan CSV/teks.
-eksepsi/: Kelas-kelas custom exception untuk validasi domain dan penyimpanan.
-entity/: Kelas domain (AlatCamping, Tenda, PeralatanMasak, TerperiksaBerkala, InfoKelayakan, KelolaAlat, Pelanggan, Petugas, PoskoCamping, Persewaan, DetailPersewaan).
-gui/: Antarmuka Swing & MVC (JendelaUtama, DialogPerlengkapan, KontrolPerlengkapan, ModelTabelPerlengkapan).
-layanan/: InventarisCamping, PemantauPersewaan (thread), dan ValidatorPerlengkapan.
-paket/: Kelas generic PaketCamping.
-AplikasiSIPACAMP.java & Main.java: Kelas utama (entry point) aplikasi.
-test/ — Pengujian unit JUnit 5 (TendaDanPersewaanTest, KontrolPerlengkapanTest).
-lib/ — Pustaka eksternal (MySQL Connector/J, JUnit).
-db_sipacamp.sql — Skrip skema dan data awal basis data MySQL.
-ClassDiagramAwalSIPACAMP.png & ClassDiagramAkhirSipacamp.png — Diagram kelas awal dan akhir proyek.
-arsip_perlengkapan_sipacamp.dat, perlengkapan_sipacamp.csv, laporan_perlengkapan_sipacamp.txt — Berkas keluaran arsip biner dan laporan inventaris.
-build.xml & manifest.mf — Konfigurasi build Apache Ant/NetBeans.
-README.md — Dokumentasi utama repositori.
+## 4. Struktur Paket
+
+- `src/` — Kode sumber utama aplikasi
+  - `aturan/` — Interface `AturanDendaCamping` dan implementasi Strategy Pattern denda
+  - `aturanurut/` — Comparator `UrutHargaLaluStok` untuk pengurutan koleksi perlengkapan
+  - `basisdata/` — Singleton `KoneksiSipacamp`, interface `PerlengkapanDAO`, dan `PerlengkapanDAOMySQL`
+  - `berkas/` — Pengelolaan penyimpanan berkas biner dan ekspor laporan CSV/teks
+  - `eksepsi/` — Kelas-kelas custom exception untuk validasi domain dan penyimpanan
+  - `entity/` — Kelas domain (`AlatCamping`, `Tenda`, `PeralatanMasak`, `TerperiksaBerkala`, `InfoKelayakan`, `KelolaAlat`, `Pelanggan`, `Petugas`, `PoskoCamping`, `Persewaan`, `DetailPersewaan`)
+  - `gui/` — Antarmuka Swing & MVC (`JendelaUtama`, `DialogPerlengkapan`, `KontrolPerlengkapan`, `ModelTabelPerlengkapan`)
+  - `layanan/` — `InventarisCamping`, `PemantauPersewaan` (thread), dan `ValidatorPerlengkapan`
+  - `paket/` — Kelas generic `PaketCamping`
+  - `AplikasiSIPACAMP.java` & `Main.java` — Kelas utama (entry point) aplikasi
+- `test/` — Pengujian unit JUnit 5 (`TendaDanPersewaanTest`, `KontrolPerlengkapanTest`)
+- `lib/` — Pustaka eksternal (`MySQL Connector/J`, `JUnit`)
+- `db_sipacamp.sql` — Skrip skema dan data awal basis data MySQL
+- `ClassDiagramAwalSIPACAMP.png` & `ClassDiagramAkhirSipacamp.png` — Diagram kelas awal dan akhir proyek
+- `arsip_perlengkapan_sipacamp.dat`, `perlengkapan_sipacamp.csv`, `laporan_perlengkapan_sipacamp.txt` — Berkas arsip biner dan laporan inventaris
+- `build.xml` & `manifest.mf` — Konfigurasi build Apache Ant/NetBeans
+- `README.md` — Dokumentasi utama repositori
 
 5. Atribusi AI
 Sesuai ketentuan integritas akademik mata kuliah Pemrograman Berorientasi Objek II, 
