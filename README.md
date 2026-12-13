@@ -1,11 +1,9 @@
-```markdown
 # SIPACAMP (Sistem Informasi Persewaan Alat Camping)
 
 **SIPACAMP (Sistem Informasi Persewaan Alat Camping)** adalah aplikasi desktop berbasis **Java 17 (Swing)** dan **MySQL** untuk mengelola inventaris perlengkapan camping (seperti tenda, peralatan masak, dan pakaian outdoor) serta memproses transaksi persewaan dan pengembalian. Aplikasi ini dikembangkan oleh **Maria Juliati Sipayung (NIM: 2505181012)**, Program Studi **D-4 Teknologi Rekayasa Perangkat Lunak (TRPL)**, Jurusan Teknik Komputer dan Informatika, **Politeknik Negeri Medan**, sebagai Proyek Mandiri mata kuliah **Pemrograman Berorientasi Objek II (PLMKB301)** dan **Praktik PBO II (PLMKK308)**.
 
 Sistem ini dirancang untuk menggantikan pencatatan manual dengan menerapkan konsep pemrograman berorientasi objek secara menyeluruh—mulai dari pewarisan (*abstract class* & *interface*), polimorfisme tanpa `instanceof`, koleksi generik dan komparator, penanganan eksepsi kustom, pola **DAO (Data Access Object)** dan **Strategy Pattern**, pemrosesan latar belakang (*multithreading* dengan `SwingWorker`), hingga pengujian unit menggunakan **JUnit**.
 
----
 
 ## 1. Fitur Utama
 
@@ -18,7 +16,6 @@ Sistem ini dirancang untuk menggantikan pencatatan manual dengan menerapkan kons
 - **Pemantauan Latar Belakang (Multithreading):** Pemantauan status persewaan secara berkala (`PemantauPersewaan`) serta pemuatan data antarmuka Swing secara asinkron menggunakan `SwingWorker` tanpa membekukan tampilan.
 - **Penanganan Eksepsi Kustom:** Validasi masukan dan aturan bisnis menggunakan hierarki eksepsi buatan sendiri (`AlatTidakSiapSewaException`, `PeriodeSewaTidakValidException`, `StokSewaKurangException`, `InputCampingTidakValidException`, dan `KesalahanPenyimpananException`) dengan pesan kesalahan yang mudah dipahami pengguna.
 
----
 
 ## 2. Cara Menjalankan
 
@@ -39,13 +36,11 @@ Sistem ini dirancang untuk menggantikan pencatatan manual dengan menerapkan kons
   ```bash
   java -jar SIPACAMP.jar
 
-```
 
 * **Melalui Apache NetBeans:**
 1. Buka proyek **SIPACAMP** di Apache NetBeans.
 2. Pastikan pustaka **MySQL Connector/J** dan **JUnit** pada folder `lib/` sudah terdaftar di **Project Properties > Libraries**.
 3. Klik **Clean and Build Project**, lalu klik **Run Project** (atau jalankan berkas utama `AplikasiSIPACAMP.java` / `Main.java`).
-
 
 
 ### Pengujian Unit (JUnit)
@@ -57,30 +52,27 @@ Pengujian otomatis mencakup skenario normal, nilai batas (*boundary value*), dan
 
 Untuk menjalankannya di Apache NetBeans, klik kanan pada proyek **SIPACAMP** lalu pilih **Test** (atau tekan `Alt + F6`).
 
----
 
 ## 3. Struktur Paket & Direktori
 
 ```text
 SIPACAMP-2505181012/
 ├── src/
-│   ├── aturan/              # Interface AturanDendaCamping dan implementasi Strategy Pattern denda
-│   ├── aturanurut/          # Comparator UrutHargaLaluStok untuk pengurutan koleksi perlengkapan
-│   ├── basisdata/           # Singleton KoneksiSipacamp, interface PerlengkapanDAO, dan PerlengkapanDAOMySQL
-│   ├── berkas/              # Pengelolaan penyimpanan berkas biner dan ekspor laporan CSV/teks
-│   ├── eksepsi/             # Kelas-kelas custom exception untuk validasi domain dan penyimpanan
-│   ├── entity/              # Kelas domain: AlatCamping (abstract), Tenda, PeralatanMasak, PakaianOutdoor,
-│   │                        # TerperiksaBerkala (interface), InfoKelayakan, KelolaAlat, Pelanggan,
-│   │                        # Petugas, PoskoCamping, Persewaan, dan DetailPersewaan
-│   ├── gui/                 # Antarmuka Swing & MVC: JendelaUtama, DialogPerlengkapan,
-│   │                        # KontrolPerlengkapan, ModelTabelPerlengkapan, dan PanelBulat
-│   ├── layanan/             # InventarisCamping, PemantauPersewaan (thread), dan ValidatorPerlengkapan
+│   ├── aturan/              # Strategy Pattern perhitungan denda
+│   ├── aturanurut/          # Comparator pengurutan harga & stok
+│   ├── basisdata/           # Koneksi Singleton & pola DAO MySQL
+│   ├── berkas/              # Serialisasi biner & ekspor laporan
+│   ├── eksepsi/             # Hierarki custom exception
+│   ├── entity/              # Model domain (AlatCamping, Tenda,
+│   │                        # PeralatanMasak, PakaianOutdoor, dll.)
+│   ├── gui/                 # Antarmuka Swing & arsitektur MVC
+│   ├── layanan/             # Inventaris, thread pemantau & validator
 │   ├── paket/               # Kelas generic PaketCamping
 │   ├── AplikasiSIPACAMP.java
 │   └── Main.java
-├── test/                    # Pengujian unit JUnit (TendaDanPersewaanTest, KontrolPerlengkapanTest)
-├── lib/                     # Pustaka eksternal (MySQL Connector/J, JUnit)
-├── gambar_alat/             # Koleksi foto produk perlengkapan camping untuk panel preview GUI
+├── test/                    # Pengujian unit JUnit
+├── lib/                     # Pustaka MySQL Connector/J & JUnit
+├── gambar_alat/             # Foto produk untuk panel preview GUI
 ├── arsip_perlengkapan_sipacamp.dat
 ├── build.xml
 ├── ClassDiagramAkhirSipacamp.png
@@ -93,11 +85,8 @@ SIPACAMP-2505181012/
 
 ```
 
----
-
 ## 4. Atribusi AI
 
 Sesuai ketentuan integritas akademik mata kuliah **Pemrograman Berorientasi Objek II**, penggunaan AI generatif (**Google Gemini**) dalam proyek ini dibatasi sebagai alat bantu diskusi konsep, peninjauan pesan kesalahan, penyusunan kerangka pengujian, dan perapian dokumentasi, dengan rincian sebagai berikut:
 
 * **Perancangan & Debugging Kode (`entity`, `gui`, `basisdata`, `test`):** Membantu peninjauan validasi logika pada `Persewaan` dan `DetailPersewaan`, pembaruan tata letak *dashboard* 3-panel Swing beserta panel *preview* foto, penanganan kesalahan kompilasi dan pengujian JUnit (`TendaDanPersewaanTest` dan `KontrolPerlengkapanTest`), serta perapian komentar JavaDoc.
-* **Dokumentasi & Diagram:** Membantu menyusun sintaks Mermaid untuk pembaruan *Class Diagram* akhir agar sesuai dengan struktur paket aktual (termasuk entitas `PakaianOutdoor`) serta menyusun kerangka dokumen `README.md` dan skrip SQL.
