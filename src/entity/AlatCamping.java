@@ -2,6 +2,9 @@ package entity;
 import java.io.Serializable;
 /**
  * Kelas induk abstrak untuk perlengkapan camping pada SIPACAMP.
+ * Dibantu oleh AI untuk menambahkan metode polimorfis detail atribut khusus
+ * agar tampilan GUI tidak menggunakan pemeriksaan instanceof.
+ *
  * @author Maria
  */
 public abstract class AlatCamping implements Serializable {
@@ -19,7 +22,7 @@ public abstract class AlatCamping implements Serializable {
         this.stok = stok;
         this.status = status;
     }
-    
+
     public String laporanRingkas() {
         String kesiapan = siapDisewakan() ? "SIAP" : "TIDAK SIAP";
         return String.format("%-10s %-26s %-12s", kodeAlat, namaAlat, kesiapan);
@@ -27,6 +30,20 @@ public abstract class AlatCamping implements Serializable {
 
     public String deskripsi() {
         return kodeAlat + " - " + namaAlat + " (Rp" + hargaSewaPerHari + "/hari, stok: " + stok + ")";
+    }
+
+    /**
+     * Mengembalikan ringkasan spesifikasi khusus tiap jenis perlengkapan secara polimorfis.
+     */
+    public String getDetailAtributKhusus() {
+        return "Perlengkapan Standar Outdoor";
+    }
+
+    /**
+     * Mengembalikan nama kategori perlengkapan untuk tampilan antarmuka.
+     */
+    public String getKategoriLabel() {
+        return getClass().getSimpleName();
     }
 
     public abstract double hitungBiayaPerawatan();

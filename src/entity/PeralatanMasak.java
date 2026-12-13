@@ -1,6 +1,7 @@
 package entity;
 import java.io.Serializable;
 /**
+ * Kelas turunan PeralatanMasak pada domain SIPACAMP.
  *
  * @author Maria
  */
@@ -15,30 +16,31 @@ public class PeralatanMasak extends AlatCamping implements InfoKelayakan, Serial
         this.kebersihanTerjaga = kebersihanTerjaga;
     }
 
-    //Menghitung biaya perawatan tetap untuk peralatan masak
     @Override
     public double hitungBiayaPerawatan() {
         return 3000;
     }
 
-    //Memeriksa kesiapan sewa peralatan masak berdasarkan kebersihan dan stok
     @Override
     public boolean siapDisewakan() {
         return stok > 0 && kebersihanTerjaga && status.equalsIgnoreCase("Tersedia");
     }
 
-    //Menampilkan detail informasi material dan kebersihan alat masak
+    @Override
+    public String getDetailAtributKhusus() {
+        return "Material " + bahanMaterial + ", Kebersihan: " + (kebersihanTerjaga ? "Higienis" : "Perlu Cuci");
+    }
+
     @Override
     public void tampilkanDetailKhusus() {
         System.out.println("Bahan Material: " + bahanMaterial + " | Kebersihan Terjaga: " + (kebersihanTerjaga ? "Ya" : "Tidak"));
     }
 
-    //Mengembalikan status kelayakan pakai peralatan masak
     @Override
     public boolean cekKondisiSiapPakai() {
         return siapDisewakan();
     }
-    
+
     public String getBahanMaterial() {
         return bahanMaterial;
     }

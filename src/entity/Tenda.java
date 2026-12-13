@@ -1,8 +1,7 @@
 package entity;
-
 import java.io.Serializable;
-
 /**
+ * Kelas turunan Tenda pada domain SIPACAMP.
  *
  * @author Maria
  */
@@ -17,25 +16,26 @@ public class Tenda extends AlatCamping implements InfoKelayakan, Serializable {
         this.kondisiPasakLengkap = kondisiPasakLengkap;
     }
 
-    // Menghitung biaya perawatan tenda berdasarkan kapasitas orang
     @Override
     public double hitungBiayaPerawatan() {
         return 5000 * kapasitasOrang;
     }
 
-    // Memeriksa kesiapan sewa tenda berdasarkan stok, pasak, dan status
     @Override
     public boolean siapDisewakan() {
         return stok > 0 && kondisiPasakLengkap && status.equalsIgnoreCase("Tersedia");
     }
 
-    // Implementasi dari Interface InfoKelayakan
+    @Override
+    public String getDetailAtributKhusus() {
+        return "Kapasitas " + kapasitasOrang + " Orang, Pasak: " + (kondisiPasakLengkap ? "Lengkap" : "Kurang");
+    }
+
     @Override
     public void tampilkanDetailKhusus() {
         System.out.println("Kapasitas: " + kapasitasOrang + " Orang | Pasak Lengkap: " + (kondisiPasakLengkap ? "Ya" : "Tidak"));
     }
 
-    // Mengembalikan status kelayakan pakai tenda
     @Override
     public boolean cekKondisiSiapPakai() {
         return siapDisewakan();

@@ -1,0 +1,18 @@
+==========================================================================
+              LAPORAN INVENTARIS PERLENGKAPAN CAMPING SIPACAMP            
+==========================================================================
+PKN-003    Jas Hujan Ponco Raincoat Heavy-Duty SIAP         | Ukuran/Bahan: All Size, PVC Ripstop Tebal (Waterproof)
+PKN-004    Sarung Tangan & Gaiter Pendaki SIAP         | Ukuran/Bahan: All Size, Polar & Nylon (Waterproof)
+MSK-005    Jerigen Air Lipat 10 Liter SIAP         | Material Plastik Food Grade, Kebersihan: Higienis
+MSK-004    Teko & Gelas Lipat Camping SIAP         | Material Silikon & Stainless, Kebersihan: Higienis
+PKN-001    Jaket Gunung Waterproof Thermal SIAP         | Ukuran/Bahan: Ukuran L/XL, Gore-Tex & Fleece (Waterproof)
+MSK-002    Kompor Portable Mini       SIAP         | Material Stainless Steel, Kebersihan: Higienis
+MSK-001    Nesting Cooking Set DS-308 SIAP         | Material Aluminium Anodized, Kebersihan: Higienis
+MSK-006    Kompor Windproof Gas Portable TIDAK SIAP   | Material Tembaga & Baja, Kebersihan: Perlu Cuci
+MSK-003    Grill Pan Lipat BBQ Outdoor SIAP         | Material Besi Anti Lengket, Kebersihan: Higienis
+PKN-002    Sepatu Trekking Vibram Outdoor SIAP         | Ukuran/Bahan: Ukuran 40-43, Kulit & Karet Vibram (Waterproof)
+TND-004    Flysheet Waterproof 3x4 Meter SIAP         | Kapasitas 4 Orang, Pasak: Lengkap
+TND-005    Bivak / Tenda Darurat Ultralight TIDAK SIAP   | Kapasitas 2 Orang, Pasak: Lengkap
+TND-002    Tenda Ultralight 2 Orang Naturehike SIAP         | Kapasitas 2 Orang, Pasak: Lengkap
+TND-001    Tenda Dome 4 Orang         SIAP         | Kapasitas 4 Orang, Pasak: Lengkap
+TND-003    Tenda Basecamp 6 Orang     TIDAK SIAP   | Kapasitas 6 Orang, Pasak: Kurang
